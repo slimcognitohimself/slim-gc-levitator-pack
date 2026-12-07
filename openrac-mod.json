@@ -1,0 +1,22 @@
+{
+  "format": 2,
+  "id": "rac2-levitator-pack",
+  "name": "Levitator Pack (Going Commando)",
+  "version": "0.1.4",
+  "author": "Slim Cognito",
+  "description": "Adds the Levitator to the Gadgets screen's Back Packs as a third slot once you own it and the Thruster Pack: the Thruster Pack with the Levitator's look.",
+  "license": "MIT",
+  "type": "native",
+  "api": "1.16",
+  "games": {
+    "rac2": [
+      "ntsc",
+      "ntsc2",
+      "pal"
+    ]
+  },
+  "plugin": {
+    "windows-x86_64": "lib/windows-x86_64/levitator_pack.dll"
+  },
+  "multiplayer": "solo"
+}
